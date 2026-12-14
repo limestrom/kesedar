@@ -4,7 +4,7 @@
   <p><strong>Track everyday spending and know what’s due on each card</strong></p>
   <p>Kesedar brings expenses, card statements, installments, budgets, and savings goals together in an offline-first iPhone app. It works without linking a bank account.</p>
   <p><strong>SwiftUI · WidgetKit · Apple Vision</strong></p>
-  <p><a href="#app-preview">App preview</a> · <a href="#a-day-with-kesedar">Daily use</a> · <a href="#from-receipt-to-saved-expense">Photo import</a> · <a href="#validation-and-status">Project status</a> · <a href="#build-the-source">Build the source</a> · <a href="#türkçe">Türkçe</a></p>
+  <p><a href="#app-preview">App preview</a> · <a href="#a-day-with-kesedar">Daily use</a> · <a href="#from-receipt-to-saved-expense">Photo import</a> · <a href="#privacy-and-security">Privacy &amp; security</a> · <a href="#validation-and-status">Project status</a> · <a href="#build-the-source">Build the source</a> · <a href="#türkçe">Türkçe</a></p>
 </div>
 
 ## App preview
@@ -66,7 +66,21 @@ Kesedar tracks the card being paid and the account funding the payment. That kee
 | WidgetKit | Home Screen summaries and spending comparisons |
 | Apple Vision | On-device text recognition for receipts and bank screenshots |
 
-Kesedar supports tracking in multiple currencies, record export, and password-encrypted backups. The app also offers an optional lock with Face ID or the device passcode.
+Kesedar supports tracking in multiple currencies and exporting records.
+
+## Privacy and security
+
+**Your finances stay on your device.** Tracking expenses, reviewing budgets and card statements, and importing receipts work without an internet connection, a Kesedar account, or a bank connection. Kesedar does not automatically sync financial records.
+
+| Protection | How it works |
+| --- | --- |
+| Encrypted local ledger | CryptoKit encrypts stored financial records with AES-256-GCM. The key stays in the iOS Keychain and is accessible only on this device while it is unlocked. |
+| Offline receipt and screenshot recognition | Apple Vision recognizes text on the iPhone. Kesedar suggests the amount and category locally. It sends neither the image nor the extracted text to a cloud AI service. |
+| Password-encrypted backups | Backup files use AES-256-GCM. A separate key is derived from your backup password using PBKDF2-HMAC-SHA-256 with a random salt and 600,000 iterations. You choose where to save the file. Excel exports are unencrypted. |
+| Optional app lock | iOS authenticates you with Face ID or your device passcode. Kesedar does not receive your biometric data or passcode. |
+| Widget privacy | The widget hides amounts by default. If you enable them, it receives a monthly summary and related totals. |
+
+See the [local ledger](source/KesedarNative.swift), [backup encryption](source/NativeBackupCodec.swift), and [on-device photo import](source/NativePhotoImport.swift) in the public source snapshot.
 
 ## Validation and status
 
@@ -92,4 +106,6 @@ The public snapshot was built against the iOS 27.2 simulator SDK. Physical-devic
 
 Kesedar, günlük harcamaları ve kredi kartı borçlarını banka hesabı bağlamadan takip etmek için geliştirdiğim bir iPhone uygulaması. Cüzdan’da hesaplarını, kullanılabilir kart limitini, ekstre tarihlerini ve taksitlerini görebilirsin. Harcama analiziyle aylık gidişatı inceleyebilir, bütçe ve birikim hedefleri oluşturabilirsin.
 
-Fiş veya banka ekran görüntüsü eklediğinde tutar ve kategori önerisi cihazda hazırlanır. Kaydetmeden önce ikisini de kontrol edebilirsin. Ana ekranı ihtiyacına göre düzenleyebilir ve uygulamayı Face ID ya da cihaz parolasıyla kilitleyebilirsin.
+Harcama takibi ve fiş okuma internet bağlantısı gerektirmez. Apple Vision, fiş ve banka ekran görüntülerini iPhone’da okur. Tutar ve kategori önerisi cihazda hazırlanır ve sen onaylayınca kaydedilir.
+
+Finans kayıtları AES-256-GCM ile şifrelenir. Anahtar, iPhone’un Anahtar Zinciri’nde cihazına bağlı olarak saklanır. Yedekleri ayrı bir parolayla şifreleyebilir, uygulamayı Face ID veya cihaz parolasıyla kilitleyebilirsin.
