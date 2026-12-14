@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>CFBundleDisplayName</key>
+	<string>Kesedar</string>
+	<key>CFBundleURLTypes</key>
+	<array>
+		<dict>
+			<key>CFBundleTypeRole</key>
+			<string>Viewer</string>
+			<key>CFBundleURLName</key>
+			<string>local.kesedar.home</string>
+			<key>CFBundleURLSchemes</key>
+			<array>
+				<string>kesedar</string>
+			</array>
+		</dict>
+	</array>
+	<key>KesedarWidgetAccessGroup</key>
+	<string>$(AppIdentifierPrefix)$(KESEDAR_WIDGET_GROUP)</string>
+	<key>UTExportedTypeDeclarations</key>
+	<array>
+		<dict>
+			<key>UTTypeConformsTo</key>
+			<array>
+				<string>public.data</string>
+				<string>public.content</string>
+			</array>
+			<key>UTTypeDescription</key>
+			<string>Kesedar şifreli yedek</string>
+			<key>UTTypeIdentifier</key>
+			<string>local.kesedar.encrypted-backup</string>
+			<key>UTTypeTagSpecification</key>
+			<dict>
+				<key>public.filename-extension</key>
+				<array>
+					<string>kesedar</string>
+				</array>
+			</dict>
+		</dict>
+		<dict>
+			<key>UTTypeConformsTo</key>
+			<array>
+				<string>public.data</string>
+			</array>
+			<key>UTTypeDescription</key>
+			<string>Kesedar widget yerleşimi</string>
+			<key>UTTypeIdentifier</key>
+			<string>local.kesedar.widget-layout-drag</string>
+		</dict>
+	</array>
+	<key>NSCameraUsageDescription</key>
+	<string>Kesedar, harcama fotoğraflarını cihazında okumak için kamerayı kullanır.</string>
+	<key>NSFaceIDUsageDescription</key>
+	<string>Kesedar, finans kayıtlarını korumak için Face ID kullanır.</string>
+</dict>
+</plist>

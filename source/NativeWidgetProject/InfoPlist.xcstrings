@@ -1,0 +1,138 @@
+{
+  "sourceLanguage": "tr",
+  "strings": {
+    "NSFaceIDUsageDescription": {
+      "comment": "Shown by iOS before asking for Face ID permission.",
+      "extractionState": "manual",
+      "localizations": {
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kesedar, finans kayıtlarını korumak için Face ID kullanır."
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kesedar uses Face ID to protect your financial records."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kesedar 使用面容 ID 保护你的财务记录。"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kesedar आपके वित्तीय रिकॉर्ड की सुरक्षा के लिए Face ID का इस्तेमाल करता है।"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kesedar usa Face ID para proteger tus registros financieros."
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "يستخدم Kesedar ميزة بصمة الوجه لحماية سجلاتك المالية."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kesedar utilise Face ID pour protéger tes données financières."
+          }
+        },
+        "bn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kesedar আপনার আর্থিক রেকর্ড সুরক্ষিত রাখতে Face ID ব্যবহার করে।"
+          }
+        },
+        "pt": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "O Kesedar usa o Face ID para proteger seus registros financeiros."
+          }
+        },
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kesedar menggunakan Face ID untuk melindungi catatan keuangan Anda."
+          }
+        },
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kesedar آپ کے مالی ریکارڈ کی حفاظت کے لیے Face ID استعمال کرتا ہے۔"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kesedar использует Face ID, чтобы защитить ваши финансовые записи."
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kesedar verwendet Face ID, um deine Finanzdaten zu schützen."
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kesedarは、財務記録を保護するためにFace IDを使用します。"
+          }
+        },
+        "pcm": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kesedar dey use Face ID to protect your money records."
+          }
+        },
+        "arz": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kesedar بيستخدم Face ID عشان يحمي سجلاتك المالية."
+          }
+        },
+        "mr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kesedar तुमच्या आर्थिक नोंदी सुरक्षित ठेवण्यासाठी Face ID वापरतो."
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kesedar dùng Face ID để bảo vệ dữ liệu tài chính của bạn."
+          }
+        },
+        "te": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "మీ ఆర్థిక రికార్డులను రక్షించడానికి Kesedar Face IDని ఉపయోగిస్తుంది."
+          }
+        },
+        "sw": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kesedar hutumia Face ID kulinda rekodi zako za kifedha."
+          }
+        },
+        "ha": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kesedar yana amfani da Face ID don kare bayanan kuɗinka."
+          }
+        }
+      }
+    }
+  },
+  "version": "1.0"
+}

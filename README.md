@@ -50,7 +50,19 @@ Development uses synthetic financial data to check statement boundaries, availab
 
 ## Project status
 
-This repository is a portfolio overview. It does not contain the app’s source code, signing material, or personal finance records.
+This repository contains the project overview and a standalone [SwiftUI source snapshot](source/). Personal records, the original development history, Apple signing identifiers, and internal QA artifacts are not included. The public copy uses a separate bundle identity and demo data.
+
+## Build the source
+
+Open [`source/NativeWidgetProject/Kesedar.xcodeproj`](source/NativeWidgetProject/Kesedar.xcodeproj) in Xcode and select an iOS simulator. To compile the app and widget without signing from the repository root:
+
+```sh
+xcodebuild -project source/NativeWidgetProject/Kesedar.xcodeproj \
+  -scheme Kesedar -configuration Release -sdk iphonesimulator \
+  -destination 'generic/platform=iOS Simulator' CODE_SIGNING_ALLOWED=NO build
+```
+
+The public snapshot was built against the iOS 27.2 simulator SDK. Physical-device signing and Keychain sharing require your own development configuration. The repository does not include an open-source license for the app code; the included fonts retain their separate license notices.
 
 ---
 
