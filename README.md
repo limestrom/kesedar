@@ -11,8 +11,8 @@
 
 | Home | Wallet |
 | :---: | :---: |
-| <a href="assets/home.png"><img src="assets/home.png" width="220" alt="Home dashboard with spending summary and financial widgets"></a> | <a href="assets/wallet.png"><img src="assets/wallet.png" width="220" alt="Wallet showing available credit and the statement timeline"></a> |
-| Review spending, budgets, and savings at a glance. | Track balances, available credit, and statement dates. |
+| <a href="assets/home.png"><img src="assets/home.png" width="220" alt="Home dashboard with spending summary and financial widgets"></a> | <a href="assets/wallet.png"><img src="assets/wallet.png" width="220" alt="Wallet showing a sample account balance and activity"></a> |
+| Review spending, budgets, and savings at a glance. | Track balances and activity across accounts. |
 
 | Spending analysis | New expense |
 | :---: | :---: |
