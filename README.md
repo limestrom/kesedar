@@ -9,17 +9,25 @@
 
 ## App preview
 
-| Home | Wallet |
-| :---: | :---: |
-| <a href="assets/home.png"><img src="assets/home.png" width="220" alt="Home dashboard with spending summary and financial widgets"></a> | <a href="assets/wallet.png"><img src="assets/wallet.png" width="220" alt="Wallet showing a sample account balance and activity"></a> |
-| Review spending, budgets, and savings at a glance. | Track balances and activity across accounts. |
+Two screen-by-screen tours, captured in the iPhone simulator in English with sample data.
 
-| Spending analysis | New expense |
-| :---: | :---: |
-| <a href="assets/analysis.png"><img src="assets/analysis.png" width="220" alt="Spending chart and monthly totals"></a> | <a href="assets/new-expense.png"><img src="assets/new-expense.png" width="220" alt="Expense entry with amount keypad, category, and date"></a> |
-| Compare recorded and planned spending. | Log a purchase manually or import it from an image. |
+### Setup tour
 
-<sub>iPhone simulator captures with sample data. Select an image to open it at full size.</sub>
+From welcome and optional opening balance to budget, payment methods, cards, savings goals, and Home layout.
+
+<p align="center">
+  <a href="assets/setup-tour.gif"><img src="assets/setup-tour.gif" width="440" alt="Animated tour of Kesedar first-time setup"></a>
+</p>
+
+### Interface tour
+
+Home, Transactions and Analysis, Wallet, New Expense, Settings, and the in-app widget gallery.
+
+<p align="center">
+  <a href="assets/interface-tour.gif"><img src="assets/interface-tour.gif" width="440" alt="Animated tour of the main Kesedar interface and widget gallery"></a>
+</p>
+
+[Home](assets/home.png) · [Analysis](assets/analysis.png) · [Wallet](assets/wallet.png) · [New expense](assets/new-expense.png)
 
 ## A day with Kesedar
 
