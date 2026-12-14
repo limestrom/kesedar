@@ -1,56 +1,54 @@
-<img src="assets/kesedar-icon.png" alt="Kesedar app icon" width="96">
+<div align="center">
+  <img src="assets/kesedar-icon.png" width="88" height="88" alt="Kesedar app icon">
+  <h1>Kesedar</h1>
+  <p><strong>Personal finance for iPhone, without a bank connection</strong></p>
+  <p>Track spending, credit card statements, installments, budgets, and savings goals in one place.</p>
+  <p><strong>SwiftUI · WidgetKit · Apple Vision</strong></p>
+  <p><a href="#app-preview">App preview</a> · <a href="#product-decisions">Product decisions</a> · <a href="#validation-and-status">Project status</a> · <a href="#build-the-source">Build the source</a> · <a href="#türkçe">Türkçe</a></p>
+</div>
 
-# Kesedar
+## App preview
 
-**An offline-first personal finance app for iPhone, built in SwiftUI.**
-
-Kesedar helps people track daily spending, credit-card statements, installments, budgets, and savings goals without connecting a bank account.
-
-| Platform | Approach | Status |
-| --- | --- | --- |
-| iOS · SwiftUI · WidgetKit | Local-first · Apple Vision OCR | In development |
-
-## Screenshots
-
-Captured in the iPhone simulator with sample data.
-
-| Home | Spending analysis |
+| Home | Wallet |
 | :---: | :---: |
-| <img src="assets/home.png" alt="Kesedar home dashboard" width="230"> | <img src="assets/analysis.png" alt="Spending chart and monthly totals" width="230"> |
+| <a href="assets/home.png"><img src="assets/home.png" width="220" alt="Home dashboard with spending summary and financial widgets"></a> | <a href="assets/wallet.png"><img src="assets/wallet.png" width="220" alt="Wallet showing available credit and the statement timeline"></a> |
+| Review spending, budgets, and savings at a glance. | Track balances, available credit, and statement dates. |
 
-| Wallet | New expense |
+| Spending analysis | New expense |
 | :---: | :---: |
-| <img src="assets/wallet.png" alt="Wallet with available credit and statement timeline" width="230"> | <img src="assets/new-expense.png" alt="New expense sheet with category, date, and keypad" width="230"> |
+| <a href="assets/analysis.png"><img src="assets/analysis.png" width="220" alt="Spending chart and monthly totals"></a> | <a href="assets/new-expense.png"><img src="assets/new-expense.png" width="220" alt="Expense entry with amount keypad, category, and date"></a> |
+| Compare recorded and planned spending. | Log a purchase manually or import it from an image. |
 
-## What it does
+<sub>iPhone simulator captures with sample data. Select an image to open it at full size.</sub>
 
-- **Wallet:** View cash, bank accounts, and credit cards together. Card activity follows the statement cycle rather than the calendar month.
-- **Spending analysis:** See recorded and planned spending separately. The widget compares equivalent elapsed days across periods.
-- **Receipt and screenshot import:** Apple Vision reads text on the device. The user reviews the suggested amount and category before saving. Turkish text can be processed even when the interface is in English.
-- **Budgets and savings:** Set goals, track money in multiple currencies, and customize the dashboard.
-- **Data portability:** Export records and create password-encrypted backups. Backup restoration on a physical iPhone is still being validated.
+## Product decisions
 
-## A design decision worth showing
+| Scenario | How Kesedar handles it |
+| --- | --- |
+| A card closes mid-month | Credit card activity follows the card’s statement cycle. Monthly budgets follow the calendar month. |
+| A bank account funds a credit card payment | The payment tracks both the funding account and the card, keeping the original purchase from being counted twice. |
+| A user compares spending early in the month | The widget compares the same number of elapsed days in each period. |
+| A receipt or bank screenshot is imported | Apple Vision reads the image on the device. The user reviews the suggested amount and category before saving. |
 
-A credit card that closes on the 15th does not behave like a calendar-month budget. Kesedar treats those as different periods. It also separates the **card being paid** from the **account funding the payment**, so a card payment is not counted as a new purchase.
+Photo import supports Turkish text even with the interface set to English. Declined payments are excluded from expense suggestions. When the user saves only some suggestions, the remaining ones stay available for review.
 
-## How photo import works
+## Technology
 
-```text
-Receipt or screenshot → On-device OCR → Candidate amount and category
-                                         ↓
-                                  User reviews and saves
-```
+| Technology | Role |
+| --- | --- |
+| SwiftUI | Native iPhone interface for transaction entry, wallet, budgets, and analysis |
+| WidgetKit | Home Screen summaries and spending comparisons |
+| Apple Vision | On-device text recognition for receipts and bank screenshots |
 
-A declined payment should not become an expense. When users save only some results, the remaining suggestions stay available for review.
+The app works offline, supports tracking in multiple currencies, and offers data export and password-encrypted backups.
 
-## Quality checks
+## Validation and status
 
-Development uses synthetic financial data to check statement boundaries, available-limit precision, installment schedules, and the behavior of the photo-review flow. Clean-install and large-text scenarios have been exercised in the simulator. Simulator checks are reported separately from physical-iPhone checks.
+**Kesedar is in development.** This repository documents the project’s design and implementation decisions as a portfolio case study.
 
-## Project status
+Validation uses sample financial records to check statement boundaries, available-credit calculations, installment schedules, and photo import. Clean-install and large-text scenarios have been exercised in the iPhone simulator. Backup restoration on a physical iPhone is still being validated.
 
-This repository contains the project overview and a standalone [SwiftUI source snapshot](source/). Personal records, the original development history, Apple signing identifiers, and internal QA artifacts are not included. The public copy uses a separate bundle identity and demo data.
+Browse the standalone [SwiftUI source snapshot](source/). The public build uses a separate bundle identity and demo data.
 
 ## Build the source
 
@@ -64,6 +62,7 @@ xcodebuild -project source/NativeWidgetProject/Kesedar.xcodeproj \
 
 The public snapshot was built against the iOS 27.2 simulator SDK. Physical-device signing and Keychain sharing require your own development configuration. The repository does not include an open-source license for the app code; the included fonts retain their separate license notices.
 
----
 
-**Türkçe:** Kesedar; harcamaları, kart ekstrelerini, taksitleri, bütçeleri ve birikim hedeflerini tek yerde takip etmek için geliştirdiğim bir iPhone uygulaması. Fiş ve ekran görüntüsü okuma cihazda çalışır; öneriler onay olmadan kaydedilmez.
+## Türkçe
+
+Kesedar, banka bağlantısı gerektirmeden harcamaları, kredi kartı ekstrelerini, taksitleri, bütçeleri ve birikim hedeflerini takip etmek için geliştirdiğim bir iPhone uygulaması. Fiş ve banka ekran görüntülerini cihazda okur. Önerilen tutar ve kategoriyi kaydetmeden önce kullanıcıya gösterir.
