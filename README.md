@@ -1,3 +1,5 @@
+<img src="assets/kesedar-icon.png" alt="Kesedar app icon" width="96">
+
 # Kesedar
 
 **An offline-first personal finance app for iPhone, built in SwiftUI.**
@@ -7,6 +9,18 @@ Kesedar helps people track daily spending, credit-card statements, installments,
 | Platform | Approach | Status |
 | --- | --- | --- |
 | iOS · SwiftUI · WidgetKit | Local-first · Apple Vision OCR | In development |
+
+## Screenshots
+
+Captured in the iPhone simulator with sample data.
+
+| Home | Spending analysis |
+| :---: | :---: |
+| <img src="assets/home.png" alt="Kesedar home dashboard" width="230"> | <img src="assets/analysis.png" alt="Spending chart and monthly totals" width="230"> |
+
+| Wallet | New expense |
+| :---: | :---: |
+| <img src="assets/wallet.png" alt="Wallet with available credit and statement timeline" width="230"> | <img src="assets/new-expense.png" alt="New expense sheet with category, date, and keypad" width="230"> |
 
 ## What it does
 
