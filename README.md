@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="assets/kesedar-icon.png" width="88" height="88" alt="Kesedar app icon">
+  <img src="assets/kesedar-icon.png" width="112" height="112" alt="Kesedar app icon">
   <h1>Kesedar</h1>
   <p><strong>Personal finance for iPhone, without a bank connection</strong></p>
   <p>Track spending, credit card statements, installments, budgets, and savings goals in one place.</p>
@@ -11,12 +11,12 @@
 
 | Home | Wallet |
 | :---: | :---: |
-| <a href="assets/home.png"><img src="assets/home.png" width="220" alt="Home dashboard with spending summary and financial widgets"></a> | <a href="assets/wallet.png"><img src="assets/wallet.png" width="220" alt="Wallet showing available credit and the statement timeline"></a> |
+| <a href="assets/home.png"><img src="assets/home.png" width="340" alt="Home dashboard with spending summary and financial widgets"></a> | <a href="assets/wallet.png"><img src="assets/wallet.png" width="340" alt="Wallet showing available credit and the statement timeline"></a> |
 | Review spending, budgets, and savings at a glance. | Track balances, available credit, and statement dates. |
 
 | Spending analysis | New expense |
 | :---: | :---: |
-| <a href="assets/analysis.png"><img src="assets/analysis.png" width="220" alt="Spending chart and monthly totals"></a> | <a href="assets/new-expense.png"><img src="assets/new-expense.png" width="220" alt="Expense entry with amount keypad, category, and date"></a> |
+| <a href="assets/analysis.png"><img src="assets/analysis.png" width="340" alt="Spending chart and monthly totals"></a> | <a href="assets/new-expense.png"><img src="assets/new-expense.png" width="340" alt="Expense entry with amount keypad, category, and date"></a> |
 | Compare recorded and planned spending. | Log a purchase manually or import it from an image. |
 
 <sub>iPhone simulator captures with sample data. Select an image to open it at full size.</sub>
